@@ -224,7 +224,6 @@ You can tune the agent's behavior by adjusting these values in the code:
 ## Contributing
 
 Contributions are welcome! Feel free to open an issue or submit a pull request for bug fixes, new features, or documentation improvements.
+## Author
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
+**Waleed ahmad** — Data Science  student, building agentic AI systems as part of a hands-on learning journey.
