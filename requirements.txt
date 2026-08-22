@@ -1,0 +1,8 @@
+langgraph
+langchain-groq
+langchain-core
+pydantic
+streamlit
+pyngrok
+pdfplumber
+fpdf2
